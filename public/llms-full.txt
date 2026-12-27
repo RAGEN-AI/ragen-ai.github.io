@@ -60,7 +60,7 @@ Yes, in most settings. Across the five models tested in BAGEN, halting when the 
 
 ## Who is behind RAGEN-AI?
 
-The series is led by the MLL Lab at Northwestern University (PI: Manling Li, https://limanling.github.io/), with project lead Zihan "Zenus" Wang and collaborators from Stanford (Jiajun Wu, Li Fei-Fei, Yejin Choi), Microsoft (Linjie Li, Zhengyuan Yang, Lijuan Wang), NYU (Kyunghyun Cho), and other institutions. Related project: VAGEN (https://vagen-ai.github.io/), world model reasoning reinforcement learning for multi-turn VLM agents.
+The series is led by the MLL Lab at Northwestern University (PI: Manling Li, https://manlingli.com/), with project lead Zihan "Zenus" Wang and collaborators from Stanford (Jiajun Wu, Li Fei-Fei, Yejin Choi), Microsoft (Linjie Li, Zhengyuan Yang, Lijuan Wang), NYU (Kyunghyun Cho), and other institutions. Related project: VAGEN (https://vagen-ai.github.io/), world model reasoning reinforcement learning for multi-turn VLM agents.
 
 ## What is LAGEN?
 

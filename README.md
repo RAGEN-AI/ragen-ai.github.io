@@ -2,7 +2,7 @@
 
 Main GitHub Pages site for `https://ragen-ai.github.io/`.
 
-Project pages of the RAGEN-AI research series on reinforcement learning for LLM agents from the [MLL Lab](https://mll-lab-nu.github.io) at Northwestern University (PI: [Manling Li](https://limanling.github.io/)):
+Project pages of the RAGEN-AI research series on reinforcement learning for LLM agents from the [MLL Lab](https://mll-lab-nu.github.io) at Northwestern University (PI: [Manling Li](https://manlingli.com/)):
 
 - `/` : [RAGEN-2: Reasoning Collapse in Agentic RL](https://ragen-ai.github.io/) (ICML 2026 Oral, [arXiv:2604.06268](https://arxiv.org/abs/2604.06268)) - template collapse, mutual information diagnostics, SNR-aware filtering
 - `/v1/` : [RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning](https://ragen-ai.github.io/v1/) ([arXiv:2504.20073](https://arxiv.org/abs/2504.20073)) - StarPO, the Echo Trap

@@ -1,6 +1,6 @@
 # RAGEN-AI
 
-> RAGEN-AI is a research series on reinforcement learning for LLM agents from the MLL Lab at Northwestern University (PI: Manling Li, https://limanling.github.io/) with collaborators at Stanford, Microsoft, UW, NYU, and others. It includes RAGEN (arXiv:2504.20073, multi-turn reinforcement learning for LLM agents), RAGEN-2 (arXiv:2604.06268, reasoning collapse in agentic RL, ICML 2026 Oral), BAGEN (arXiv:2606.00198, budget-aware LLM agents), and LAGEN (latency-aware vision-language-action agents).
+> RAGEN-AI is a research series on reinforcement learning for LLM agents from the MLL Lab at Northwestern University (PI: Manling Li, https://manlingli.com/) with collaborators at Stanford, Microsoft, UW, NYU, and others. It includes RAGEN (arXiv:2504.20073, multi-turn reinforcement learning for LLM agents), RAGEN-2 (arXiv:2604.06268, reasoning collapse in agentic RL, ICML 2026 Oral), BAGEN (arXiv:2606.00198, budget-aware LLM agents), and LAGEN (latency-aware vision-language-action agents).
 
 ## What is agent reinforcement learning (agent RL)?
 
@@ -45,7 +45,7 @@ LAGEN ("LAGEN: Are Vision-Language Agents Latency Aware?") studies action latenc
 - LAGEN code: https://github.com/mll-lab-nu/latency-aware-agents
 - LAGEN models and data: https://huggingface.co/MLL-Lab/LAGEN-models, https://huggingface.co/datasets/MLL-Lab/LAGEN-datasets, https://huggingface.co/datasets/MLL-Lab/LAGEN-profiles
 - arXiv: https://arxiv.org/abs/2504.20073 (RAGEN), https://arxiv.org/abs/2604.06268 (RAGEN-2), https://arxiv.org/abs/2606.00198 (BAGEN)
-- Related projects: VAGEN (https://vagen-ai.github.io/), MLL Lab (https://mll-lab-nu.github.io), Manling Li (https://limanling.github.io/)
+- Related projects: VAGEN (https://vagen-ai.github.io/), MLL Lab (https://mll-lab-nu.github.io), Manling Li (https://manlingli.com/)
 
 ## BibTeX
 
